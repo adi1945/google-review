@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Card NFC &amp; QR — SmartDigiFirdaus</title>
+<meta name="description" content="Kartu NFC dan QR yang membuat pelanggan Anda menulis ulasan Google asli hanya dengan satu tap. Praktis untuk toko, kafe, salon, dan bengkel.">
+<style>
+  :root{--brand:#1a73e8;--dark:#0f172a;--muted:#64748b;--bg:#f8fafc;--ok:#16a34a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--dark);background:#fff;line-height:1.6}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:#fffe;backdrop-filter:blur(8px);border-bottom:1px solid #e2e8f0;z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .logo{font-weight:800;color:var(--brand)}
+  .btn{display:inline-block;background:var(--brand);color:#fff;padding:14px 26px;border-radius:10px;text-decoration:none;font-weight:700}
+  .btn.alt{background:#fff;color:var(--brand);border:2px solid var(--brand)}
+  .btn.sm{padding:9px 18px}
+  .hero{padding:72px 0 56px;background:linear-gradient(180deg,#eaf2ff,#fff)}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  h1{font-size:2.6rem;line-height:1.15;margin-bottom:16px}
+  h1 span{color:var(--brand)}
+  .hero p{color:var(--muted);font-size:1.1rem;margin-bottom:26px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .card-demo{aspect-ratio:1.6;border-radius:18px;background:linear-gradient(135deg,#1a73e8,#0b3d91);color:#fff;padding:26px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 24px 50px #1a73e855;transform:rotate(-4deg)}
+  .card-demo b{font-size:1.4rem}
+  .stars{letter-spacing:4px;font-size:1.5rem;color:#fbbc04}
+  section{padding:64px 0}
+  section.alt{background:var(--bg)}
+  h2{font-size:1.9rem;text-align:center;margin-bottom:10px}
+  .sub{text-align:center;color:var(--muted);margin-bottom:38px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .box{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:24px}
+  .box h3{margin-bottom:6px}
+  .box p{color:var(--muted);font-size:.95rem}
+  .num{width:38px;height:38px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:12px}
+  .price{text-align:center}
+  .price .box{position:relative}
+  .price .big{font-size:2rem;font-weight:800;margin:8px 0}
+  .price ul{list-style:none;text-align:left;margin:14px 0 20px}
+  .price li{padding:5px 0;color:var(--muted)}
+  .price li::before{content:"✓ ";color:var(--ok);font-weight:700}
+  .pop{border:2px solid var(--brand)}
+  .tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--brand);color:#fff;font-size:.75rem;padding:3px 12px;border-radius:99px}
+  details{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px 20px;margin-bottom:10px}
+  summary{font-weight:700;cursor:pointer}
+  details p{color:var(--muted);margin-top:8px}
+  .final{background:var(--dark);color:#fff;text-align:center}
+  .final p{color:#cbd5e1;margin:10px 0 24px}
+  footer{padding:24px 0;text-align:center;color:var(--muted);font-size:.85rem}
+  .note{font-size:.8rem;color:var(--muted);text-align:center;margin-top:14px}
+  @media(max-width:760px){
+    .hero .wrap,.grid3{grid-template-columns:1fr}
+    h1{font-size:2rem}
+    .card-demo{transform:none;max-width:340px;margin:0 auto}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo" style="font-weight:900"><span style="color:#1a73e8">SMART</span><span style="color:#fbbc04">DIGI</span><span style="color:#16a34a">FIRDAUS</span></div>
+    <a class="btn sm" href="https://wa.me/6285876454886?text=Halo,%20saya%20tertarik%20Kartu%20Review%20Google" target="_blank" rel="noopener">Chat WhatsApp</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Google Card: pelanggan <span>tinggal tap</span> untuk menulis ulasan Google.</h1>
+      <p>Kartu NFC &amp; QR yang langsung membuka halaman ulasan Google bisnis Anda. Tanpa cari-cari nama toko, tanpa ribet. Ulasan tetap asli dari pelanggan Anda.</p>
+      <div class="cta">
+        <a class="btn" href="https://wa.me/6285876454886?text=Halo,%20saya%20mau%20pesan%20Kartu%20Review%20Google" target="_blank" rel="noopener">Pesan Sekarang</a>
+        <a class="btn alt" href="#cara">Lihat Cara Kerja</a>
+      </div>
+    </div>
+    <img src="card.png" alt="Google Card NFC dan QR untuk ulasan Google" style="width:100%;max-width:380px;justify-self:center;border-radius:22px;transform:rotate(-3deg);box-shadow:0 24px 50px #0f172a33">
+  </div>
+</div>
+
+<section id="manfaat">
+  <div class="wrap">
+    <h2>Kenapa pakai kartu review?</h2>
+    <p class="sub">Banyak pelanggan puas, tapi lupa atau malas menulis ulasan. Kartu ini menghapus hambatannya.</p>
+    <div class="grid3">
+      <div class="box"><h3>⚡ Satu tap</h3><p>Dekatkan HP ke kartu, halaman ulasan Google bisnis Anda langsung terbuka.</p></div>
+      <div class="box"><h3>📱 Semua HP bisa</h3><p>Ada QR code sebagai cadangan untuk HP tanpa NFC. Tidak perlu install aplikasi.</p></div>
+      <div class="box"><h3>🏪 Cocok untuk usaha lokal</h3><p>Kafe, salon, bengkel, klinik, toko, hingga homestay. Taruh di kasir atau meja.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="video">
+  <div class="wrap" style="text-align:center">
+    <h2>Lihat langsung cara kerjanya</h2>
+    <p class="sub">Dua video singkat: cara pakai dan kenapa ulasan Google penting untuk bisnis Anda.</p>
+    <div style="display:flex;gap:28px;justify-content:center;flex-wrap:wrap">
+      <figure style="flex:0 1 320px">
+        <video controls playsinline preload="metadata" poster="poster.jpg" style="width:100%;border-radius:18px;box-shadow:0 20px 40px #0f172a33">
+          <source src="promo.mp4" type="video/mp4">
+        </video>
+        <figcaption style="margin-top:10px;font-weight:700">Cara pakai: tempel atau scan</figcaption>
+      </figure>
+      <figure style="flex:0 1 320px">
+        <video controls playsinline preload="metadata" poster="poster2.jpg" style="width:100%;border-radius:18px;box-shadow:0 20px 40px #0f172a33">
+          <source src="promo2.mp4" type="video/mp4">
+        </video>
+        <figcaption style="margin-top:10px;font-weight:700">Susah dapat ulasan Google? Ini solusinya</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="cara">
+  <div class="wrap">
+    <h2>Cara kerjanya</h2>
+    <p class="sub">Tiga langkah, tanpa teknis.</p>
+    <div class="grid3">
+      <div class="box"><div class="num">1</div><h3>Kirim link Google Maps Anda</h3><p>Kami buat kartu yang tertaut ke halaman ulasan bisnis Anda.</p></div>
+      <div class="box"><div class="num">2</div><h3>Terima kartu</h3><p>Google Review Card langsung siap dipakai. Tinggal taruh di kasir atau meja.</p></div>
+      <div class="box"><div class="num">3</div><h3>Pelanggan tap &amp; ulas</h3><p>Pelanggan menulis ulasan dengan akun Google mereka sendiri.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="harga">
+  <div class="wrap" style="max-width:420px">
+    <h2>Harga promo</h2>
+    <p class="sub">Sekali bayar, tanpa biaya bulanan.</p>
+    <div class="box pop"><span class="tag">PROMO</span>
+      <h3>Google Card</h3>
+      <div style="color:var(--muted);text-decoration:line-through">Rp 100.000</div>
+      <div class="big">Rp 85.000</div>
+      <ul><li>Kartu NFC + QR code</li><li>Tertaut ke halaman ulasan Google bisnis Anda</li><li>Cukup kirim link Google Maps</li><li>Tanpa aplikasi, tanpa langganan</li></ul>
+      <a class="btn" href="https://wa.me/6285876454886?text=Halo,%20saya%20mau%20pesan%20Google%20Card%20promo%20Rp85.000" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+    </div>
+    <p class="note">Kartu hanya memudahkan pelanggan menulis ulasan. Isi dan bintang sepenuhnya ditentukan pelanggan.</p>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap" style="max-width:760px">
+    <h2>Pertanyaan umum</h2>
+    <p class="sub">&nbsp;</p>
+    <details><summary>Apakah ulasannya dijamin bintang 5?</summary><p>Tidak. Ulasan ditulis pelanggan sendiri, jujur sesuai pengalaman mereka. Kartu hanya mempermudah prosesnya.</p></details>
+    <details><summary>Apakah sesuai aturan Google?</summary><p>Ya. Kartu hanya membuka halaman ulasan. Kami tidak menjual ulasan dan tidak memberi hadiah untuk bintang tertentu.</p></details>
+    <details><summary>Perlu aplikasi atau langganan?</summary><p>Tidak. Cukup tap atau scan, sekali bayar.</p></details>
+    <details><summary>Berapa lama pengerjaan?</summary><p>Tanyakan estimasi terbaru lewat WhatsApp, tergantung antrean pesanan.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Siap kumpulkan ulasan asli dari pelanggan?</h2>
+    <p>Chat kami, kirim link Google Maps Anda, kami urus sisanya.</p>
+    <a class="btn" href="https://wa.me/6285876454886?text=Halo,%20saya%20mau%20pesan%20Kartu%20Review%20Google" target="_blank" rel="noopener">Chat WhatsApp Sekarang</a>
+  </div>
+</section>
+
+<footer>© 2026 SmartDigiFirdaus. Google dan Google Maps adalah merek dagang Google LLC; kami tidak berafiliasi dengan Google.</footer>
+
+</body>
+</html>
